@@ -1,0 +1,165 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#667eea,#764ba2,#23a6d5,#23d5ab);
+    background-size:400% 400%;
+    animation:bgAnimation 10s ease infinite;
+}
+
+/* Animated Background */
+@keyframes bgAnimation{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Glass Card */
+.container{
+    width:400px;
+    padding:35px;
+    text-align:center;
+
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.3);
+
+    border-radius:25px;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.35),
+    inset 0 1px 1px rgba(255,255,255,.3);
+
+    animation:float 3s ease-in-out infinite;
+}
+
+/* Floating Effect */
+@keyframes float{
+    0%,100%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+h1{
+    color:white;
+    margin-bottom:25px;
+    text-shadow:2px 2px 8px rgba(0,0,0,.3);
+}
+.icon{
+    font-size:55px;
+    margin-bottom:10px;
+    animation:bounce 2s infinite;
+}
+
+.subtitle{
+    color:white;
+    font-size:15px;
+    margin-bottom:20px;
+    opacity:.9;
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+}
+
+input{
+    width:100%;
+    padding:15px;
+    margin:12px 0;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+    background:rgba(255,255,255,.85);
+    transition:.3s;
+}
+
+input:focus{
+    transform:scale(1.03);
+    box-shadow:0 0 15px #00eaff;
+}
+
+/* 3D Button */
+button{
+    width:100%;
+    padding:15px;
+    margin-top:10px;
+
+    border:none;
+    border-radius:12px;
+
+    font-size:18px;
+    font-weight:bold;
+
+    color:white;
+
+    cursor:pointer;
+
+    background:linear-gradient(45deg,#ff416c,#ff4b2b);
+
+    box-shadow:0 8px 0 #c0392b;
+
+    transition:.2s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 18px rgba(0,0,0,.4);
+}
+
+button:active{
+    transform:translateY(6px);
+    box-shadow:0 2px 0 #c0392b;
+}
+
+/* Result Box */
+#result{
+    margin-top:25px;
+    padding:18px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.2);
+
+    color:white;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    font-weight:500;
+
+    backdrop-filter:blur(10px);
+
+    transition:.4s;
+}
+
+/* Responsive */
+@media(max-width:450px){
+
+.container{
+    width:90%;
+}
+
+}
